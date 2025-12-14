@@ -1,0 +1,87 @@
+.header-gif {
+    width: 300px;
+    max-height: 150px;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-bottom: 0%;
+}
+.dark-mode .header-gif {
+    opacity: 0.8;
+}
+
+.HP-navbar{
+    color: #3B4953;
+    text-align: center;
+}
+body {
+    background-color: #90AB8B;
+    color: #3B4953;
+    font-size: large;
+    font-style: inherits;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.HP-mainContent {
+    background-color:  rgba(144, 171, 139, 0.85);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 30px;
+    text-align: center;
+    font-size: 20px;
+    list-style: inside;
+}
+
+.HP-mainContent a {
+    color: blue;
+}
+.HP-mainContent a:hover{
+    color: white;
+}
+.dark-mode{
+    background-color: #1C352D;
+}
+
+.dark-mode .HP-navbar{
+  
+  color: #ffffff;
+  text-align: center;
+}
+
+.dark-mode .HP-mainContent a {
+    color: #ff0000;
+}
+
+.dark-mode .HP-mainContent a:hover {
+    color: #ffffff;
+}
+
+.dark-mode .HP-mainContent {
+    color: #ffffff;
+    text-align: center;
+    list-style: inside;
+    background-color: #1C352D;
+}
+
+
+#themeBtn {
+    background-color: #5A7863;
+    color: #EBF4DD;
+    border: 1px solid #EBF4DD;
+    padding: 10px;
+    margin: 0px 8px;
+}
+
+hr {
+    border: 1px solid #ffffff;
+}
+
+#footer {
+    text-align: center;
+    font-weight: bold;
+    color: #3B4953;
+}
+
+.dark-mode #footer{
+    color: #ffffff;
+    
+}
